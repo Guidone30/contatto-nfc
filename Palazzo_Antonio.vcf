@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Palazzo;Antonio;;Avv.;
+FN:Avv. Antonio Palazzo
+TEL;TYPE=WORK,VOICE:+39091331101
+EMAIL;TYPE=INTERNET:antoniopalazzo1996@hotmail.com
+item1.EMAIL;TYPE=INTERNET:antoniopalazzo@pecaruba.it
+item1.X-ABLabel:PEC
+ADR;TYPE=WORK:;;Piazza V.E. Orlando\, 6;Palermo;PA;90138;Italia
+END:VCARD

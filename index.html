@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="light dark">
+<title>Contatti digitali</title>
+<style>
+:root{--bg:#f5f6f8;--card:#fff;--ink:#14161a;--mute:#6a7280;--line:#e6e8ec;--acc:#0b5fff;--accink:#fff}
+@media(prefers-color-scheme:dark){:root{--bg:#0e1013;--card:#171a1f;--ink:#f1f3f6;--mute:#98a1b0;--line:#262b33;--acc:#4d8dff;--accink:#071022}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-text-size-adjust:100%}
+main{max-width:1040px;margin:0 auto;padding:28px 16px 48px}
+h1{font-size:1.5rem;margin:0 0 4px;letter-spacing:-.01em}
+.sub{margin:0 0 24px;color:var(--mute)}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:14px}
+.card header{display:flex;gap:12px;align-items:center}
+.av{flex:none;width:44px;height:44px;border-radius:50%;background:var(--acc);color:var(--accink);display:grid;place-items:center;font-weight:600;font-size:.95rem}
+h2{font-size:1.1rem;margin:0;line-height:1.25}
+.role{margin:2px 0 0;color:var(--mute);font-size:.88rem}
+ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;flex:1}
+li{display:grid;grid-template-columns:76px 1fr;gap:8px;font-size:.93rem;align-items:baseline}
+li span{color:var(--mute);font-size:.8rem}
+li a,li em{color:var(--ink);font-style:normal;overflow-wrap:anywhere;text-decoration:none}
+li a:hover{color:var(--acc)}
+.act{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.btn{display:flex;align-items:center;justify-content:center;min-height:46px;padding:0 10px;border-radius:12px;border:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:600;font-size:.92rem;text-align:center}
+.btn.primary{background:var(--acc);border-color:var(--acc);color:var(--accink)}
+.btn:active{transform:scale(.98)}
+.btn:focus-visible,li a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+@media(max-width:380px){.act{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main>
+  <h1>Contatti digitali</h1>
+  <p class="sub">Tocca &laquo;Salva contatto&raquo; per aggiungere la persona alla rubrica.</p>
+  <section class="grid" aria-label="Elenco contatti">
+    <article class="card">
+      <header><div class="av" aria-hidden="true">ML</div><div><h2>Matteo La Fata</h2><p class="role">Presidente FNA Confsal</p></div></header>
+      <ul>
+        <li><span>Telefono</span><a href="tel:+393337598673">333 759 8673</a></li>
+<li><span>Email</span><a href="mailto:fnasiciliacalabria@gmail.com">fnasiciliacalabria@gmail.com</a></li>
+<li><span>Sito</span><a href="https://www.patronatocafpisacane.it" rel="noopener">www.patronatocafpisacane.it</a></li>
+      </ul>
+      <div class="act">
+        <a class="btn primary" href="Matteo_La_Fata.vcf">Salva contatto</a>
+        <a class="btn" href="Matteo_La_Fata.vcf" download="Matteo_La_Fata.vcf">Scarica vCard</a>
+      </div>
+    </article>
+    <article class="card">
+      <header><div class="av" aria-hidden="true">DP</div><div><h2>Domenico Perricone</h2></div></header>
+      <ul>
+        <li><span>Telefono</span><a href="tel:+393342084137">334 208 4137</a></li>
+<li><span>Email</span><a href="mailto:doreminico@yahoo.it">doreminico@yahoo.it</a></li>
+<li><span>Indirizzo</span><em>Corso Calatafimi, 429, 90129 Palermo</em></li>
+      </ul>
+      <div class="act">
+        <a class="btn primary" href="Perricone_Domenico.vcf">Salva contatto</a>
+        <a class="btn" href="Perricone_Domenico.vcf" download="Perricone_Domenico.vcf">Scarica vCard</a>
+      </div>
+    </article>
+    <article class="card">
+      <header><div class="av" aria-hidden="true">RD</div><div><h2>Roberto Di Bella</h2></div></header>
+      <ul>
+        <li><span>Telefono</span><a href="tel:+393479706694">347 970 6694</a></li>
+<li><span>Email</span><a href="mailto:rdb78@hotmail.it">rdb78@hotmail.it</a></li>
+<li><span>Indirizzo</span><em>Corso Calatafimi, 429, 90129 Palermo</em></li>
+      </ul>
+      <div class="act">
+        <a class="btn primary" href="Di_Bella_Roberto.vcf">Salva contatto</a>
+        <a class="btn" href="Di_Bella_Roberto.vcf" download="Di_Bella_Roberto.vcf">Scarica vCard</a>
+      </div>
+    </article>
+    <article class="card">
+      <header><div class="av" aria-hidden="true">PS</div><div><h2>Paride Seminara</h2></div></header>
+      <ul>
+        <li><span>Telefono</span><a href="tel:+393920982208">392 098 2208</a></li>
+<li><span>Email</span><a href="mailto:paridesemi@gmail.com">paridesemi@gmail.com</a></li>
+<li><span>Indirizzo</span><em>Corso Calatafimi, 429, 90129 Palermo</em></li>
+      </ul>
+      <div class="act">
+        <a class="btn primary" href="Seminara_Paride.vcf">Salva contatto</a>
+        <a class="btn" href="Seminara_Paride.vcf" download="Seminara_Paride.vcf">Scarica vCard</a>
+      </div>
+    </article>
+    <article class="card">
+      <header><div class="av" aria-hidden="true">AT</div><div><h2>Antonino Torre</h2></div></header>
+      <ul>
+        <li><span>Telefono</span><a href="tel:+393938228976">393 822 8976</a></li>
+<li><span>Email</span><a href="mailto:studiotorreantonino@gmail.com">studiotorreantonino@gmail.com</a></li>
+<li><span>Indirizzo</span><em>Corso Alberto Amedeo, 74, 90138 Palermo</em></li>
+      </ul>
+      <div class="act">
+        <a class="btn primary" href="Torre_Antonino.vcf">Salva contatto</a>
+        <a class="btn" href="Torre_Antonino.vcf" download="Torre_Antonino.vcf">Scarica vCard</a>
+      </div>
+    </article>
+    <article class="card">
+      <header><div class="av" aria-hidden="true">GG</div><div><h2>Girolama Galati</h2></div></header>
+      <ul>
+        <li><span>Telefono</span><a href="tel:+393926281267">392 628 1267</a></li>
+<li><span>Email</span><a href="mailto:galati.amministrazione@gmail.com">galati.amministrazione@gmail.com</a></li>
+<li><span>Indirizzo</span><em>Via Isidoro La Lumia, 7, 90139 Palermo</em></li>
+      </ul>
+      <div class="act">
+        <a class="btn primary" href="Galati_Girolama.vcf">Salva contatto</a>
+        <a class="btn" href="Galati_Girolama.vcf" download="Galati_Girolama.vcf">Scarica vCard</a>
+      </div>
+    </article>
+    <article class="card">
+      <header><div class="av" aria-hidden="true">AP</div><div><h2>Avv. Antonio Palazzo</h2><p class="role">Avvocato</p></div></header>
+      <ul>
+        <li><span>Telefono</span><a href="tel:+39091331101">091 331101</a></li>
+<li><span>Email</span><a href="mailto:antoniopalazzo1996@hotmail.com">antoniopalazzo1996@hotmail.com</a></li>
+<li><span>PEC</span><a href="mailto:antoniopalazzo@pecaruba.it">antoniopalazzo@pecaruba.it</a></li>
+<li><span>Indirizzo</span><em>Piazza V.E. Orlando, 6, 90138 Palermo</em></li>
+      </ul>
+      <div class="act">
+        <a class="btn primary" href="Palazzo_Antonio.vcf">Salva contatto</a>
+        <a class="btn" href="Palazzo_Antonio.vcf" download="Palazzo_Antonio.vcf">Scarica vCard</a>
+      </div>
+    </article>
+  </section>
+</main>
+</body>
+</html>
