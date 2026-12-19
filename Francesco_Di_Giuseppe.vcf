@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Di Giuseppe;Francesco;;;
+FN:Francesco Di Giuseppe
+ORG:BNL BNP Paribas
+TITLE:Financial Banker
+TEL;TYPE=CELL,VOICE:+393425560590
+EMAIL;TYPE=INTERNET:francesco.digiuseppe@fb.bnpparibas.com
+item1.EMAIL;TYPE=INTERNET:f.digiuseppe@pec.it
+item1.X-ABLabel:PEC
+URL:https://bnl.it
+END:VCARD
